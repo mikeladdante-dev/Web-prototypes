@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Cafe & Garden | Demo Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Cornerstone Cafe</div>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <h1>Freshly roasted coffee & handmade plates.</h1>
+      <p>A lightweight, mobile-friendly demo website built for local small businesses.</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu" class="section">
+      <h2>Our Menu</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+      </div>
+      <div class="grid" id="menu-grid">
+        <div class="card" data-category="drinks">
+          <h3>Flat White</h3>
+          <p>Double espresso with velvety steamed milk.</p>
+          <span class="price">$4.75</span>
+        </div>
+        <div class="card" data-category="drinks">
+          <h3>Iced Matcha Latte</h3>
+          <p>Ceremonial-grade matcha over ice with oat or dairy milk.</p>
+          <span class="price">$5.50</span>
+        </div>
+        <div class="card" data-category="food">
+          <h3>Sourdough Avocado Toast</h3>
+          <p>Smashed avocado, chili flakes, lemon, and poached egg.</p>
+          <span class="price">$12.00</span>
+        </div>
+        <div class="card" data-category="food">
+          <h3>Roast Chicken Focaccia</h3>
+          <p>Herb-roasted chicken, pesto, mozzarella, and greens.</p>
+          <span class="price">$14.50</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <h2>Built for Speed & Simplicity</h2>
+      <p>
+        This prototype requires no heavy frameworks or plugins. It is designed to load fast
+        on phones and make it easy for customers to check your menu, hours, and location.
+      </p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Visit Us</h2>
+      <p><strong>Hours:</strong> Daily, 7:30 AM – 4:00 PM</p>
+      <p><strong>Location:</strong> 123 Main Street, Downtown</p>
+      <p><strong>Email:</strong> hello@example-cafe.com</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Cornerstone Cafe Demo — Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
